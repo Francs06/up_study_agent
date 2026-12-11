@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T04:09:23.962055+00:00",
-  "generated_at_human": "11 December 2026 at 04:09 SAST",
-  "focus_today": "Check your upcoming deadlines and stay on top of reading assignments.",
-  "total_upcoming_deadlines": 0,
+  "generated_at": "2026-12-11T20:17:04.041418+00:00",
+  "generated_at_human": "11 December 2026 at 20:17 SAST",
+  "focus_today": "Franco, you've got the Academic Exclusion Support Session tomorrow at EBIT House\u2014that's your priority today. Get that sorted first, then you can plan your summer school prep with a clear head.",
+  "total_upcoming_deadlines": 5,
   "courses": {
     "_190939_1": {
       "name": "MOW 217",
@@ -47,5 +47,56 @@
       "new_documents": []
     }
   },
-  "all_deadlines": []
+  "all_deadlines": [
+    {
+      "title": "Academic Exclusion Support Session - EBIT House",
+      "due_date": "2026-12-12",
+      "due_time": "12:00",
+      "course_id": "_192832_1",
+      "course_name": "_192832_1",
+      "label": "ANNOUNCEMENT",
+      "event_type": "ANNOUNCEMENT",
+      "url": null
+    },
+    {
+      "title": "WTW 238: Summer School Lectures",
+      "due_date": "2027-01-04",
+      "due_time": "08:00",
+      "course_id": "WTW 238 S2 2026",
+      "course_name": "WTW 238 S2 2026",
+      "label": "ANNOUNCEMENT",
+      "event_type": "ANNOUNCEMENT",
+      "url": null
+    },
+    {
+      "title": "WTW 263: Summer School Lectures",
+      "due_date": "2027-01-04",
+      "due_time": "14:00",
+      "course_id": "WTW 263 S2 2026",
+      "course_name": "WTW 263 S2 2026",
+      "label": "ANNOUNCEMENT",
+      "event_type": "ANNOUNCEMENT",
+      "url": null
+    },
+    {
+      "title": "WTW 263: Summer School Examination",
+      "due_date": "2027-01-15",
+      "due_time": "14:00",
+      "course_id": "WTW 263 S2 2026",
+      "course_name": "WTW 263 S2 2026",
+      "label": "ANNOUNCEMENT",
+      "event_type": "ANNOUNCEMENT",
+      "url": null
+    },
+    {
+      "title": "WTW 238: Summer School Examination",
+      "due_date": "2027-01-16",
+      "due_time": "08:00",
+      "course_id": "WTW 238 S2 2026",
+      "course_name": "WTW 238 S2 2026",
+      "label": "ANNOUNCEMENT",
+      "event_type": "ANNOUNCEMENT",
+      "url": null
+    }
+  ]
 }
