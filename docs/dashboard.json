@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T20:17:04.041418+00:00",
-  "generated_at_human": "11 December 2026 at 20:17 SAST",
-  "focus_today": "Franco, you've got the Academic Exclusion Support Session tomorrow at EBIT House\u2014that's your priority today. Get that sorted first, then you can plan your summer school prep with a clear head.",
+  "generated_at": "2026-12-12T03:57:54.771012+00:00",
+  "generated_at_human": "12 December 2026 at 03:57 SAST",
+  "focus_today": "**Focus for Today**\n\nYou have the EBIT House Academic Exclusion Support Session due *today* (12 December) \u2014 make sure you've completed or submitted that if required. After that, your priority shifts to preparing for the two summer school exams in January: WTW 263 (15 Jan) and WTW 238 (16 Jan), so start reviewing the lecture material as it uploads starting 4 January.",
   "total_upcoming_deadlines": 5,
   "courses": {
     "_190939_1": {
@@ -49,7 +49,7 @@
   },
   "all_deadlines": [
     {
-      "title": "Academic Exclusion Support Session - EBIT House",
+      "title": "EBIT House: Academic Exclusion Support Session",
       "due_date": "2026-12-12",
       "due_time": "12:00",
       "course_id": "_192832_1",
@@ -59,7 +59,7 @@
       "url": null
     },
     {
-      "title": "WTW 238: Summer School Lectures",
+      "title": "WTW 238 Summer School: Lectures",
       "due_date": "2027-01-04",
       "due_time": "08:00",
       "course_id": "WTW 238 S2 2026",
@@ -89,7 +89,7 @@
       "url": null
     },
     {
-      "title": "WTW 238: Summer School Examination",
+      "title": "WTW 238 Summer School: Examination",
       "due_date": "2027-01-16",
       "due_time": "08:00",
       "course_id": "WTW 238 S2 2026",
