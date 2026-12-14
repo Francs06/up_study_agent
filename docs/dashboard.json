@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T02:20:58.114882+00:00",
-  "generated_at_human": "14 December 2026 at 02:20 SAST",
-  "focus_today": "# Focus for Today\n\nYou've got breathing room before January 4th, so use today to map out a study schedule for WTW 238 and WTW 263\u2014both have lectures due in 3 weeks and exams stacked right after. Lock in which days you'll tackle each subject's summer school content so you're not scrambling mid-January.",
-  "total_upcoming_deadlines": 6,
+  "generated_at": "2026-12-14T20:12:12.708226+00:00",
+  "generated_at_human": "14 December 2026 at 20:12 SAST",
+  "focus_today": "Franco, your most urgent priority is the **ETDP SETA debt settlement application\u2014it's due Friday (18 Dec), just 4 days away**. Get that submitted first. After that, you can focus on prep for the summer school lectures starting 4 January.",
+  "total_upcoming_deadlines": 5,
   "courses": {
     "_190939_1": {
       "name": "MOW 217",
@@ -49,6 +49,16 @@
   },
   "all_deadlines": [
     {
+      "title": "ETDP SETA Historical Student Debt Settlement Programme - Application Deadline",
+      "due_date": "2026-12-18",
+      "due_time": "12:00",
+      "course_id": "_192835_1",
+      "course_name": "_192835_1",
+      "label": "ANNOUNCEMENT",
+      "event_type": "ANNOUNCEMENT",
+      "url": null
+    },
+    {
       "title": "WTW 238: Summer School Lectures",
       "due_date": "2027-01-04",
       "due_time": "08:00",
@@ -61,26 +71,6 @@
     {
       "title": "WTW 263: Summer School Lectures",
       "due_date": "2027-01-04",
-      "due_time": "14:00",
-      "course_id": "WTW 263 S2 2026",
-      "course_name": "WTW 263 S2 2026",
-      "label": "ANNOUNCEMENT",
-      "event_type": "ANNOUNCEMENT",
-      "url": null
-    },
-    {
-      "title": "WTW 238: Summer School Lectures (Day 8)",
-      "due_date": "2027-01-13",
-      "due_time": "08:00",
-      "course_id": "WTW 238 S2 2026",
-      "course_name": "WTW 238 S2 2026",
-      "label": "ANNOUNCEMENT",
-      "event_type": "ANNOUNCEMENT",
-      "url": null
-    },
-    {
-      "title": "WTW 263: Summer School Lectures",
-      "due_date": "2027-01-13",
       "due_time": "14:00",
       "course_id": "WTW 263 S2 2026",
       "course_name": "WTW 263 S2 2026",
