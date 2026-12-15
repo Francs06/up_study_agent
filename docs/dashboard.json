@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T20:12:12.708226+00:00",
-  "generated_at_human": "14 December 2026 at 20:12 SAST",
-  "focus_today": "Franco, your most urgent priority is the **ETDP SETA debt settlement application\u2014it's due Friday (18 Dec), just 4 days away**. Get that submitted first. After that, you can focus on prep for the summer school lectures starting 4 January.",
-  "total_upcoming_deadlines": 5,
+  "generated_at": "2026-12-15T08:17:32.725142+00:00",
+  "generated_at_human": "15 December 2026 at 08:17 SAST",
+  "focus_today": "Franco, you've got 3 days left to submit your ETDP SETA Historical Student Debt Settlement application\u2014don't let this slip. Knock out the application today or tomorrow so you're not scrambling Thursday morning. Check if you need any missing documents now.",
+  "total_upcoming_deadlines": 1,
   "courses": {
     "_190939_1": {
       "name": "MOW 217",
@@ -54,46 +54,6 @@
       "due_time": "12:00",
       "course_id": "_192835_1",
       "course_name": "_192835_1",
-      "label": "ANNOUNCEMENT",
-      "event_type": "ANNOUNCEMENT",
-      "url": null
-    },
-    {
-      "title": "WTW 238: Summer School Lectures",
-      "due_date": "2027-01-04",
-      "due_time": "08:00",
-      "course_id": "WTW 238 S2 2026",
-      "course_name": "WTW 238 S2 2026",
-      "label": "ANNOUNCEMENT",
-      "event_type": "ANNOUNCEMENT",
-      "url": null
-    },
-    {
-      "title": "WTW 263: Summer School Lectures",
-      "due_date": "2027-01-04",
-      "due_time": "14:00",
-      "course_id": "WTW 263 S2 2026",
-      "course_name": "WTW 263 S2 2026",
-      "label": "ANNOUNCEMENT",
-      "event_type": "ANNOUNCEMENT",
-      "url": null
-    },
-    {
-      "title": "WTW 263: Summer School Examination",
-      "due_date": "2027-01-15",
-      "due_time": "14:00",
-      "course_id": "WTW 263 S2 2026",
-      "course_name": "WTW 263 S2 2026",
-      "label": "ANNOUNCEMENT",
-      "event_type": "ANNOUNCEMENT",
-      "url": null
-    },
-    {
-      "title": "WTW 238: Summer School Examination",
-      "due_date": "2027-01-16",
-      "due_time": "08:00",
-      "course_id": "WTW 238 S2 2026",
-      "course_name": "WTW 238 S2 2026",
       "label": "ANNOUNCEMENT",
       "event_type": "ANNOUNCEMENT",
       "url": null
