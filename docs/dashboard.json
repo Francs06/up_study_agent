@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T17:04:38.252089+00:00",
-  "generated_at_human": "17 December 2026 at 17:04 SAST",
-  "focus_today": "**Focus for Today:**\n\nFranco, you have until tomorrow to submit your ETDP SETA Historical Student Debt Settlement Programme application\u2014don't let this slip. Spend the next few hours gathering any missing documents and completing the form so you can submit it before the 2026-12-18 deadline.",
-  "total_upcoming_deadlines": 1,
+  "generated_at": "2026-12-18T10:10:57.197383+00:00",
+  "generated_at_human": "18 December 2026 at 10:10 SAST",
+  "focus_today": "# Focus for Today\n\nHey Franco\u2014you're in that sweet spot before the holiday break where most deadlines have cleared. Use today to either wrap up any lingering lab reports or problem sets that'll bug you over break, or start reviewing for any exams in January. Either way, don't coast into the holidays with loose ends.",
+  "total_upcoming_deadlines": 0,
   "courses": {
     "_190939_1": {
       "name": "MOW 217",
@@ -47,16 +47,5 @@
       "new_documents": []
     }
   },
-  "all_deadlines": [
-    {
-      "title": "ETDP SETA Historical Student Debt Settlement Programme - Application Deadline",
-      "due_date": "2026-12-18",
-      "due_time": "12:00",
-      "course_id": "_192835_1",
-      "course_name": "_192835_1",
-      "label": "ANNOUNCEMENT",
-      "event_type": "ANNOUNCEMENT",
-      "url": null
-    }
-  ]
+  "all_deadlines": []
 }
