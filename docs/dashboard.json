@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T20:04:08.163279+00:00",
-  "generated_at_human": "21 December 2026 at 20:04 SAST",
-  "focus_today": "# Focus for Today\n\nHey Franco\u2014you're in the holiday break window with no active deadlines, so this is your chance to catch up on fundamentals or get ahead on next semester's material. Pick one specific topic that's been fuzzy (thermodynamics? fluid mechanics?) and work through it properly rather than spreading yourself thin.",
-  "total_upcoming_deadlines": 0,
+  "generated_at": "2026-12-22T10:54:54.870074+00:00",
+  "generated_at_human": "22 December 2026 at 10:54 SAST",
+  "focus_today": "**Focus for Today:**\n\nFranco, you have **less than 24 hours** to submit your Exxaro Feeder Bursary application\u2014this deadline is tomorrow (Dec 23). Stop everything else and finalize your application today; this bursary could make a real difference for your 3rd year funding.",
+  "total_upcoming_deadlines": 2,
   "courses": {
     "_190939_1": {
       "name": "MOW 217",
@@ -47,5 +47,26 @@
       "new_documents": []
     }
   },
-  "all_deadlines": []
+  "all_deadlines": [
+    {
+      "title": "Exxaro Feeder Bursary Programme 2027 - Application Deadline",
+      "due_date": "2026-12-23",
+      "due_time": "08:00",
+      "course_id": "_192835_1",
+      "course_name": "_192835_1",
+      "label": "ANNOUNCEMENT",
+      "event_type": "ANNOUNCEMENT",
+      "url": null
+    },
+    {
+      "title": "Exxaro Feeder Bursary Programme 2027 - Application Deadline",
+      "due_date": "2026-12-23",
+      "due_time": "08:00",
+      "course_id": "_192835_1",
+      "course_name": "_192835_1",
+      "label": "ANNOUNCEMENT",
+      "event_type": "ANNOUNCEMENT",
+      "url": null
+    }
+  ]
 }
