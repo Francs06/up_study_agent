@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T17:51:39.755368+00:00",
-  "generated_at_human": "22 December 2026 at 17:51 SAST",
-  "focus_today": "**Focus for Today:**\n\nFranco, you have **less than 24 hours** to submit the Exxaro Feeder Bursary application\u2014this deadline is tomorrow (Wednesday). Stop everything else and finish your application now; bursaries like this are critical for funding your studies, and missing it costs you real money for 2027.",
-  "total_upcoming_deadlines": 2,
+  "generated_at": "2026-12-23T11:03:11.573914+00:00",
+  "generated_at_human": "23 December 2026 at 11:03 SAST",
+  "focus_today": "Hey Franco! You're in a good spot\u2014no pending deadlines today. Use this time to review any concepts from your recent courses that felt shaky, or get ahead on readings for January if classes resume soon. Otherwise, enjoy the break guilt-free.",
+  "total_upcoming_deadlines": 0,
   "courses": {
     "_190939_1": {
       "name": "MOW 217",
@@ -47,26 +47,5 @@
       "new_documents": []
     }
   },
-  "all_deadlines": [
-    {
-      "title": "Exxaro Feeder Bursary Programme 2027 - Application Deadline",
-      "due_date": "2026-12-23",
-      "due_time": "08:00",
-      "course_id": "_192835_1",
-      "course_name": "_192835_1",
-      "label": "ANNOUNCEMENT",
-      "event_type": "ANNOUNCEMENT",
-      "url": null
-    },
-    {
-      "title": "Exxaro Feeder Bursary Programme 2027 - Application Deadline",
-      "due_date": "2026-12-23",
-      "due_time": "08:00",
-      "course_id": "_192835_1",
-      "course_name": "_192835_1",
-      "label": "ANNOUNCEMENT",
-      "event_type": "ANNOUNCEMENT",
-      "url": null
-    }
-  ]
+  "all_deadlines": []
 }
